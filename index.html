@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rezaday - Global Tech Powerhouse</title>
+
+  <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+
+  <!-- Animate.css for animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- AOS - Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-gray-900 bg-opacity-90 z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="#" class="flex items-center space-x-3">
+        <img src="assets/images/logo.svg" alt="Rezaday Logo" class="h-16 w-16" />
+        <span class="text-3xl font-extrabold tracking-wide text-blue-400 hover:text-blue-500">Rezaday</span>
+      </a>
+      <nav class="space-x-8 text-lg font-semibold">
+        <a href="#about" class="hover:text-blue-400 transition">About</a>
+        <a href="#services" class="hover:text-blue-400 transition">Services</a>
+        <a href="#experts" class="hover:text-blue-400 transition">Experts</a>
+        <a href="#join" class="hover:text-blue-400 transition">Join</a>
+        <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Parallax Background -->
+  <section
+    class="relative h-screen flex flex-col justify-center items-center text-center overflow-hidden"
+  >
+    <!-- Background images with opacity and animation -->
+    <div
+      class="absolute inset-0 -z-10 bg-cover bg-center opacity-20 animate__animated animate__fadeIn"
+      style="background-image: url('https://images.unsplash.com/photo-1504386106331-3e4e71712b38?auto=format&fit=crop&w=1950&q=80');"
+    ></div>
+    <div
+      class="absolute inset-0 -z-20 bg-cover bg-center opacity-10 animate__animated animate__fadeIn animate__delay-1s"
+      style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1950&q=80');"
+    ></div>
+
+    <h1
+      class="text-5xl md:text-7xl font-extrabold tracking-wide max-w-4xl animate__animated animate__fadeInDown"
+      data-aos="fade-down"
+    >
+      Empowering <span class="text-blue-400">Global Innovation</span>
+    </h1>
+    <p
+      class="mt-6 text-xl md:text-2xl max-w-3xl text-gray-300 animate__animated animate__fadeInUp"
+      data-aos="fade-up"
+    >
+      Rezaday brings together top experts in <span class="text-blue-400">Cloud</span>, <span class="text-blue-400">DevOps</span>, and <span class="text-blue-400">Full Stack Development</span> to build solutions that matter worldwide.
+    </p>
+    <div class="mt-10 space-x-6">
+      <a
+        href="#hire"
+        class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-full font-semibold transition shadow-lg"
+        >Hire Us</a
+      >
+      <a
+        href="#join"
+        class="bg-transparent border border-blue-500 hover:bg-blue-500 hover:text-white text-blue-500 px-8 py-3 rounded-full font-semibold transition shadow-lg"
+        >Join Us</a
+      >
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section
+    id="about"
+    class="py-20 bg-gradient-to-r from-gray-800 via-gray-900 to-black text-gray-100"
+  >
+    <div class="container mx-auto max-w-5xl text-center px-6">
+      <h2
+        class="text-4xl font-bold mb-6 tracking-wider"
+        data-aos="fade-right"
+      >
+        About Rezaday
+      </h2>
+      <p class="text-lg md:text-xl leading-relaxed max-w-3xl mx-auto" data-aos="fade-left">
+        Rezaday is a powerhouse of technology experts delivering cutting-edge Cloud, DevOps, and Full Stack Development services. We connect innovative companies with world-class talent to solve the most complex challenges.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-gray-800 text-gray-100">
+    <div class="container mx-auto max-w-6xl px-6">
+      <h2 class="text-4xl font-bold text-center mb-12" data-aos="zoom-in">
+        Our Expertise
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-12">
+        <!-- Cloud Engineering -->
+        <div
+          class="bg-gray-900 p-8 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <i class="fas fa-cloud fa-4x text-blue-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Cloud Engineering</h3>
+          <p>
+            Architecting scalable, secure, and resilient cloud infrastructure on AWS, Azure, and GCP.
+          </p>
+        </div>
+
+        <!-- DevOps -->
+        <div
+          class="bg-gray-900 p-8 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <i class="fas fa-server fa-4x text-green-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">DevOps</h3>
+          <p>
+            CI/CD pipelines, infrastructure as code, automation, monitoring, and cloud-native operations.
+          </p>
+        </div>
+
+        <!-- Full Stack Development -->
+        <div
+          class="bg-gray-900 p-8 rounded-lg shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          <i class="fas fa-code fa-4x text-purple-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Full Stack Development</h3>
+          <p>
+            End-to-end software development: UI/UX, backend APIs, databases, and cloud integration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Carousel / Gallery -->
+  <section
+    id="projects"
+    class="py-20 bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 text-gray-100"
+  >
+    <div class="container mx-auto max-w-6xl px-6">
+      <h2
+        class="text-4xl font-bold mb-12 text-center"
+        data-aos="fade-up"
+      >
+        Recent Projects
+      </h2>
+      <div
+        class="relative overflow-hidden rounded-lg shadow-lg"
+        data-aos="zoom-in"
+      >
+        <div
+          id="project-slider"
+          class="flex space-x-6 overflow-x-auto scrollbar-thin scrollbar-thumb-blue-600 scrollbar-track-gray-900"
+          style="scroll-behavior: smooth;"
+        >
+          <!-- Sample project cards -->
+          <div class="min-w-[300px] bg-gray-800 rounded-lg shadow-lg flex-shrink-0 hover:scale-105 transform transition duration-300">
+            <img
+              src="https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=600&q=80"
+              alt="Project 1"
+              class="rounded-t-lg h-48 w-full object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">Cloud Migration Platform</h3>
+              <p class="text-gray-300 text-sm">
+                Seamless migration for enterprises to AWS and Azure clouds.
+              </p>
+            </div>
+          </div>
+
+          <div class="min-w-[300px] bg-gray-800 rounded-lg shadow-lg flex-shrink-0 hover:scale-105 transform transition duration-300">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80"
+              alt="Project 2"
+              class="rounded-t-lg h-48 w-full object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">DevOps Automation</h3>
+              <p class="text-gray-300 text-sm">
+                CI/CD pipelines for faster delivery and quality assurance.
+              </p>
+            </div>
+          </div>
+
+          <div class="min-w-[300px] bg-gray-800 rounded-lg shadow-lg flex-shrink-0 hover:scale-105 transform transition duration-300">
+            <img
+              src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=600&q=80"
+              alt="Project 3"
+              class="rounded-t-lg h-48 w-full object-cover"
+            />
+            <div class="p-4">
+              <h3 class="text-xl font-semibold mb-2">Full Stack Web App</h3>
+              <p class="text-gray-300 text-sm">
+                Modern React & Node.js application with scalable backend.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet the Experts Section -->
+  <section
+    id="experts"
+    class="py-20 bg-gray-900 text-gray-100"
+  >
+    <div class="container mx-auto max-w-6xl px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center" data-aos="fade-up">
+        Meet Our Experts
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-12"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+        <!-- Expert Card -->
+        <div class="bg-gray-800 rounded-lg shadow-lg p-6 text-center hover:shadow-2xl transition">
+          <img
+            src="assets/images/expert_1.jpg"
+            alt="Expert 1"
+            class="mx-auto rounded-full w-32 h-32 mb-4 object-cover"
+          />
+          <h3 class="text-xl font-semibold mb-1">Rebira Adugna</h3>
+          <p class="text-blue-400 font-semibold mb-2">Cloud Engineer</p>
+          <p class="text-gray-300 text-sm mb-3">Building scalable cloud platforms and security.</p>
+          <a href="https://linkedin.com/in/rebira" target="_blank" class="text-blue-500 hover:text-blue-400 transition inline-block">
+            <i class="fab fa-linkedin fa-lg"></i> LinkedIn
+          </a>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg shadow-lg p-6 text-center hover:shadow-2xl transition">
+          <img
+            src="assets/images/expert_2.jpg"
+            alt="Expert 2"
+            class="mx-auto rounded-full w-32 h-32 mb-4 object-cover"
+          />
+          <h3 class="text-xl font-semibold mb-1">Meklit Alemu</h3>
+          <p class="text-green-400 font-semibold mb-2">DevOps Specialist</p>
+          <p class="text-gray-300 text-sm mb-3">Automation and cloud infrastructure management.</p>
+          <a href="https://linkedin.com/in/alemu" target="_blank" class="text-green-500 hover:text-green-400 transition inline-block">
+            <i class="fab fa-linkedin fa-lg"></i> LinkedIn
+          </a>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg shadow-lg p-6 text-center hover:shadow-2xl transition">
+          <img
+            src="assets/images/expert_3.jpg"
+            alt="Expert 3"
+            class="mx-auto rounded-full w-32 h-32 mb-4 object-cover"
+          />
+          <h3 class="text-xl font-semibold mb-1">Michael Gizachew</h3>
+          <p class="text-purple-400 font-semibold mb-2">Full Stack Developer</p>
+          <p class="text-gray-300 text-sm mb-3">Building web apps with modern frontend & backend tech.</p>
+          <a href="https://linkedin.com/in/hana" target="_blank" class="text-purple-500 hover:text-purple-400 transition inline-block">
+            <i class="fab fa-linkedin fa-lg"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-20 bg-gradient-to-r from-blue-900 to-blue-700 text-gray-100">
+    <div class="container mx-auto max-w-5xl text-center px-6">
+      <h2 class="text-4xl font-bold mb-12" data-aos="zoom-in-up">
+        Why Choose Rezaday?
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-3 gap-12"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+        <div class="space-y-4">
+          <i class="fas fa-rocket fa-4x text-blue-300"></i>
+          <h3 class="text-xl font-semibold">Innovative Solutions</h3>
+          <p>We deliver state-of-the-art solutions tailored to your business needs.</p>
+        </div>
+        <div class="space-y-4">
+          <i class="fas fa-users fa-4x text-blue-300"></i>
+          <h3 class="text-xl font-semibold">Experienced Team</h3>
+          <p>Top-tier experts in Cloud, DevOps, and Full Stack Development.</p>
+        </div>
+        <div class="space-y-4">
+          <i class="fas fa-globe fa-4x text-blue-300"></i>
+          <h3 class="text-xl font-semibold">Global Reach</h3>
+          <p>We serve clients around the world, bridging borders through tech.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us / Hire Us -->
+  <section
+    id="join"
+    class="py-20 bg-gray-900 text-gray-100 text-center"
+  >
+    <div class="container mx-auto max-w-3xl px-6">
+      <h2
+        class="text-4xl font-bold mb-6"
+        data-aos="fade-up"
+      >
+        Ready to Work With Us?
+      </h2>
+      <p class="mb-12" data-aos="fade-up" data-aos-delay="100">
+        Whether you're a company seeking expert solutions or a skilled professional looking to join Rezaday — let's connect.
+      </p>
+      <a href="registration.html#hire" class="inline-block bg-blue-600 hover:bg-blue-700 px-10 py-3 rounded-full font-semibold shadow-lg mr-6 transition" data-aos="zoom-in">
+        Register as Company
+      </a>
+      <a href="registration.html#join" class="inline-block bg-green-600 hover:bg-green-700 px-10 py-3 rounded-full font-semibold shadow-lg transition" data-aos="zoom-in" data-aos-delay="200">
+        Join as Expert
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer
+    id="contact"
+    class="bg-gray-900 text-gray-400 py-12 text-center text-sm"
+  >
+    <p>© 2025 Rezaday | All rights reserved.</p>
+    <div class="mt-6 flex justify-center space-x-8 text-gray-500">
+      <a href="https://t.me/rebikbusiness" target="_blank" aria-label="Telegram" class="hover:text-blue-400 transition">
+        <i class="fab fa-telegram fa-lg"></i>
+      </a>
+      <a href="#" aria-label="GitHub" class="hover:text-gray-300 transition">
+        <i class="fab fa-github fa-lg"></i>
+      </a>
+      <a href="#" aria-label="LinkedIn" class="hover:text-blue-500 transition">
+        <i class="fab fa-linkedin fa-lg"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

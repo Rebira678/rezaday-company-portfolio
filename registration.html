@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rezaday Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">Rezaday Registration</h1>
+      <nav class="space-x-6">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container mx-auto my-12 p-6 bg-white rounded-lg shadow-md max-w-4xl">
+    <h2 class="text-3xl font-semibold mb-8 text-center">Register with Rezaday</h2>
+    <div class="flex justify-center mb-8 space-x-6">
+      <button id="tab-company" class="px-6 py-2 font-semibold bg-blue-600 text-white rounded hover:bg-blue-700 transition">Company</button>
+      <button id="tab-expert" class="px-6 py-2 font-semibold bg-gray-200 text-gray-700 rounded hover:bg-gray-300 transition">Expert</button>
+    </div>
+
+    <form id="form-company" class="space-y-6" style="display: block;">
+      <div>
+        <label for="company-name" class="block font-medium mb-2">Company Name</label>
+        <input type="text" id="company-name" name="companyName" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="project-title" class="block font-medium mb-2">Project Title</label>
+        <input type="text" id="project-title" name="projectTitle" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="project-desc" class="block font-medium mb-2">Project Description</label>
+        <textarea id="project-desc" name="projectDescription" required rows="4"
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+      <div>
+        <label for="contact-email" class="block font-medium mb-2">Contact Email</label>
+        <input type="email" id="contact-email" name="contactEmail" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div class="text-center">
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700 transition">Submit</button>
+      </div>
+    </form>
+
+    <form id="form-expert" class="space-y-6" style="display: none;">
+      <div>
+        <label for="expert-name" class="block font-medium mb-2">Full Name</label>
+        <input type="text" id="expert-name" name="expertName" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="expert-email" class="block font-medium mb-2">Email</label>
+        <input type="email" id="expert-email" name="expertEmail" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="expert-stack" class="block font-medium mb-2">Field of Expertise</label>
+        <select id="expert-stack" name="expertStack" required
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="">Select</option>
+          <option value="Cloud">Cloud Engineering</option>
+          <option value="DevOps">DevOps</option>
+          <option value="Fullstack">Full Stack Development</option>
+        </select>
+      </div>
+      <div>
+        <label for="expert-linkedin" class="block font-medium mb-2">LinkedIn Profile</label>
+        <input type="url" id="expert-linkedin" name="expertLinkedIn"
+          placeholder="https://linkedin.com/in/yourprofile"
+          class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div class="text-center">
+        <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded hover:bg-green-700 transition">Submit</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    const tabCompany = document.getElementById("tab-company");
+    const tabExpert = document.getElementById("tab-expert");
+    const formCompany = document.getElementById("form-company");
+    const formExpert = document.getElementById("form-expert");
+
+    tabCompany.addEventListener("click", () => {
+      tabCompany.classList.add("bg-blue-600", "text-white");
+      tabCompany.classList.remove("bg-gray-200", "text-gray-700");
+
+      tabExpert.classList.remove("bg-green-600", "text-white");
+      tabExpert.classList.add("bg-gray-200", "text-gray-700");
+
+      formCompany.style.display = "block";
+      formExpert.style.display = "none";
+    });
+
+    tabExpert.addEventListener("click", () => {
+      tabExpert.classList.add("bg-green-600", "text-white");
+      tabExpert.classList.remove("bg-gray-200", "text-gray-700");
+
+      tabCompany.classList.remove("bg-blue-600", "text-white");
+      tabCompany.classList.add("bg-gray-200", "text-gray-700");
+
+      formExpert.style.display = "block";
+      formCompany.style.display = "none";
+    });
+
+    formCompany.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Company registration submitted! We'll be in touch.");
+      formCompany.reset();
+    });
+
+    formExpert.addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Expert registration submitted! Welcome aboard.");
+      formExpert.reset();
+    });
+  </script>
+</body>
+</html>
